@@ -1,8 +1,8 @@
 KHONSU-UPDATE 1
 app khonsu-tv
-version 1.10.0
-date 2026-11-07
-windows KHONSU-TV-1.10.0.exe 3408896 7d6bc5bd9c59dcebe1a283b2742ebfe3da8aa4c42a7d4df020f7a4c2b933947d
+version 1.10.1
+date 2026-12-29
+windows KHONSU-TV-1.10.1.exe 3434496 76415f403c27db21c87c680c6a2ee2c7625c7276bf7072c91df71f5634605b71
 android KHONSU-TV-1.10.0.apk 3155724 5b37b67fc54a391691b9f9eebe3c181928fda021b76b184d82af576d6f5d14f7 11000
-note A new home page: a big picture from your subscription - what you left part-way, your favorites and the newest - with its story and Play, changing by itself. The sections are a row of small cards under it.
-sig iV4ubFaDSl7CwUFfnNEQGd+2qzElM2lip1CsCqNVkftBR+zTKrR1JEarnDktf+mudVANtHri8N1V10b48E1b5in7wUjhBqAGwiEVj7Im3ftc4gxk9BomgpvX07qJpBc3mIfzlJPBAD7405LSaYO8YFSgoXaOdQ5U+8OdN6mDvXDSjOQM7WYWDdvMFRgOMf/4mes751BbIjCDDgX4uREMdyFBInrd58HqTmzDc++SYYrEuQJmWi8KSV6yJ9jzsqOf7NN/GWG44etmb7UYrkcoiTmYGlu0CqSd36fRCBrvKxk/0N4RwMves8SO6+pW0UNIGQYyayWeL6XTs6CWmN8o57oO+ZvxdjPzXoBxGTYphVi+I4fsBJMio1hvNOEUCx5RHAuoDzFid+HCb1PUFfXZcZ/Tt1QI0CwQcynXw6rHAGWOrYvF5jAEbzZJ7K36FJoYs0FrOrHaNfbDnatVMZ9Bv0SksE/YjMMQ8LYyDh54e26TZ5zQI6JG87lnTOWOkxc1
+note Hold a skip down and it runs faster; Start from the beginning is a button of its own; much lighter on a Samsung TV.
+sig JjVU7XPkw4uUicsucl73Uqve+Aicoh0+bPwpLA1IRqL8n3Wpcac4ui/XQvWYZ388q6OS2a7ze4iLy/AMIv7wI8FWy01bb3e3durWcGLPoMLY8jzQLHh4aOn9bCITOxHwhsVUL765ceZ0mveFcTW//GcWrwIYr9j7WdZXD35p0izhhhJTeo7BSczb528m7zK9vTY/N+NBA+xbnhnlKA6va9I419LpucdBmSAXpMCkcSI9bQFLjq+PBIz2sBFW4pdO+92RW2uHuWYbAEnDL8NUiW4Yga8d41a99vgJaObjNgiHy8sD2Dqlvde7eTscRi91GJOWwDIHfNY4y21uxIDUIhrOyS5kE2X6ZPgLp2mUGMBOy1FqoaMm+NXb9QLfpsqPMS2APo5+iRGQV2+FPBvRjhT6QTfJ7Av+LB7VC20TH3hr0lwRjH4TV6vsmAT1ACMhJGgSal+5vYfocho6V/HQJU6ZnPHsGgQ9gGmJooT1VDU9NudPKvWFtH6uoMe+bzxT
